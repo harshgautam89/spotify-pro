@@ -1,2 +1,2 @@
 # spotify-pro
-A demo spotify website without JavaScript only used HTML &amp; CSS
+This is a Demo for Git & GitHub class.
